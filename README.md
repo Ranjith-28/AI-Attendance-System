@@ -8,15 +8,15 @@ The system provides separate interfaces for teachers and students, allowing teac
 ## Key Features
 
 Face Recognition: Identifies registered students from classroom photographs using facial recognition.
-Voice Recognition: Provides an additional attendance verification method using voice profiles.
-Student Registration: Allows students to register and create their profiles.
-Teacher Authentication: Secure teacher login and authentication.
-Subject Management: Teachers can create subjects and manage student enrollment.
-QR Code Enrollment: Students can join subjects using QR codes or shared class links.
-Automated Attendance: Processes classroom photos and individual audio recordings to identify students.
-Attendance Confirmation: Allows teachers to review and confirm attendance records.
-Attendance Reports: Provides attendance statistics and reports for teachers and students.
-Cloud Database: Stores student profiles, subject details, and attendance records using Supabase.
+-Voice Recognition: Provides an additional attendance verification method using voice profiles.
+-Student Registration: Allows students to register and create their profiles.
+-Teacher Authentication: Secure teacher login and authentication.
+-Subject Management: Teachers can create subjects and manage student enrollment.
+-QR Code Enrollment: Students can join subjects using QR codes or shared class links.
+-Automated Attendance: Processes classroom photos and individual audio recordings to identify students.
+-Attendance Confirmation: Allows teachers to review and confirm attendance records.
+-Attendance Reports: Provides attendance statistics and reports for teachers and students.
+-Cloud Database: Stores student profiles, subject details, and attendance records using Supabase.
 
 ## Technologies Used
 Python
