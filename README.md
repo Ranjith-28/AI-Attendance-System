@@ -39,23 +39,18 @@ The system provides separate interfaces for teachers and students, allowing teac
 1. Clone the Repository - git clone https://github.com/Ranjith-28/AI-Attendance-System.git
 
 2. Run the AttendX Application
- - Open a terminal and navigate to the AttendX directory.
- -   cd AI-Attendance-System/AttendX
+ - Open a terminal and navigate to the AttendX directory:- cd AI-Attendance-System/AttendX
 
- - Install the required dependencies using the project's requirements file.
- -   pip install -r requirements.txt
+ - Install the required dependencies using the project's requirements file:- pip install -r requirements.txt
 
- - Start the Streamlit application:
- -   streamlit run app.py
+ - Start the Streamlit application:- streamlit run app.py
 
 3. Run the Frontend Application
- - Open another terminal and navigate to the frontend directory.
- -   cd AI-Attendance-System/AttendX-Frontend
+ - Open another terminal and navigate to the frontend directory:- cd AI-Attendance-System/AttendX-Frontend
 
  - Install its required dependencies, if a separate requirements file is provided.
 
- - Start the Flask application:
- -   python app.py
+ - Start the Flask application:- python app.py
 
 - The frontend landing page runs on port 5002, while the main Streamlit application runs on port 8501.
 
